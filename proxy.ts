@@ -6,7 +6,7 @@ const PUBLIC_PREFIXES = ["/login", "/api/auth", "/_next", "/favicon.ico"];
 // OAuth callbacks always return to the canonical host, so sign-in must start there
 const CANONICAL_URL = process.env.NEXTAUTH_URL?.trim();
 
-export function middleware(req: NextRequest) {
+export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
   if (process.env.VERCEL_ENV === "production" && CANONICAL_URL) {

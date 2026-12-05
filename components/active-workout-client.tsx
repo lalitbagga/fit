@@ -174,6 +174,8 @@ export function ActiveWorkoutClient({ workoutId, workoutNotes, exercises: initia
   // Elapsed time (client-only to avoid a server/client mismatch)
   const [now, setNow] = useState<number | null>(null);
   useEffect(() => {
+    // Intentional: initialize the clock client-only to avoid SSR/CSR mismatch
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setNow(Date.now());
     const id = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(id);
@@ -215,6 +217,8 @@ export function ActiveWorkoutClient({ workoutId, workoutNotes, exercises: initia
   }
 
   useEffect(() => {
+    // Intentional: clear the countdown whenever the timer is cancelled/completed
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (restEndsAt === null) { setRestSeconds(null); return; }
 
     function tick() {
@@ -258,6 +262,8 @@ export function ActiveWorkoutClient({ workoutId, workoutNotes, exercises: initia
   // Keep the swap sheet inside the visible area when a mobile keyboard opens.
   useEffect(() => {
     if (!swapTarget) {
+      // Intentional: drop stale viewport measurements when the sheet closes
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setSwapViewport(null);
       return;
     }

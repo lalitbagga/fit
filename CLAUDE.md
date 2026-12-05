@@ -38,7 +38,7 @@ prisma/
                          WorkoutExercise, Set
   seed.ts              — 4 templates + 17 exercises in ExerciseLibrary
 auth.ts                — NextAuth config (Google provider + PrismaAdapter)
-middleware.ts          — Route protection (checks session cookie directly,
+proxy.ts              — Route protection (checks session cookie directly,
                          NOT auth() — avoids redirect loops)
 lib/
   prisma.ts            — Prisma client singleton
@@ -70,8 +70,8 @@ components/
 - Streak walks backward from today; skips today if no workout yet (mid-day check)
 - Templates: seeded "GoodLife Plans" (no delete) vs user-created "My Workouts" (deletable)
 - ExerciseLibrary table ensures canonical exercise names (no typos across sessions)
-- middleware.ts checks `authjs.session-token` / `__Secure-authjs.session-token` cookie directly
-  (using auth() wrapper in middleware causes ERR_TOO_MANY_REDIRECTS)
+- proxy.ts (Next 16: renamed from middleware.ts) checks `authjs.session-token` / `__Secure-authjs.session-token` cookie directly
+  (using auth() wrapper causes ERR_TOO_MANY_REDIRECTS)
 - All pages are `force-dynamic` — data is user-specific
 
 ## Database (Neon PostgreSQL)

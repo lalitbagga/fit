@@ -19,27 +19,30 @@ import type { ProgressPoint } from "@/lib/actions";
 type Tab = "weight" | "volume";
 type TooltipEntry = { value?: number; name?: string };
 
+const UNIT_LABEL = "lb";
+
+// Defined at module scope — components must not be created during render
+function ChartTooltip({ active, payload, label: lbl }: { active?: boolean; payload?: TooltipEntry[]; label?: string }) {
+  if (!active || !payload?.length) return null;
+  const value = payload[0].value ?? 0;
+  const name = payload[0].name ?? "";
+  return (
+    <div className="rounded-lg border border-border bg-card px-3 py-2 shadow-lg text-sm">
+      <p className="font-semibold text-foreground">{lbl}</p>
+      <p className="text-primary">
+        {name === "maxWeight"
+          ? `${value} ${UNIT_LABEL}`
+          : `${value.toLocaleString()} ${UNIT_LABEL} vol`}
+      </p>
+    </div>
+  );
+}
+
 export function ExerciseChart({ data }: { data: ProgressPoint[] }) {
   const [tab, setTab] = useState<Tab>("weight");
-  const label = "lb";
+  const label = UNIT_LABEL;
 
   const displayData = data;
-
-  function Tooltip_({ active, payload, label: lbl }: { active?: boolean; payload?: TooltipEntry[]; label?: string }) {
-    if (!active || !payload?.length) return null;
-    const value = payload[0].value ?? 0;
-    const name = payload[0].name ?? "";
-    return (
-      <div className="rounded-lg border border-border bg-card px-3 py-2 shadow-lg text-sm">
-        <p className="font-semibold text-foreground">{lbl}</p>
-        <p className="text-primary">
-          {name === "maxWeight"
-            ? `${value} ${label}`
-            : `${value.toLocaleString()} ${label} vol`}
-        </p>
-      </div>
-    );
-  }
 
   if (data.length === 0) {
     return (
@@ -102,7 +105,7 @@ export function ExerciseChart({ data }: { data: ProgressPoint[] }) {
                 tickLine={false}
                 tickFormatter={(v) => `${v}${label}`}
               />
-              <Tooltip content={<Tooltip_ />} />
+              <Tooltip content={<ChartTooltip />} />
               {firstWeight > 0 && (
                 <ReferenceLine
                   y={firstWeight}
@@ -136,7 +139,7 @@ export function ExerciseChart({ data }: { data: ProgressPoint[] }) {
                 tickLine={false}
                 tickFormatter={(v) => v >= 1000 ? `${(v / 1000).toFixed(1)}k` : `${v}`}
               />
-              <Tooltip content={<Tooltip_ />} />
+              <Tooltip content={<ChartTooltip />} />
               <Bar
                 dataKey="totalVolume"
                 name="totalVolume"
