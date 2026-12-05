@@ -3,7 +3,7 @@
 Personal workout tracker for GoodLife gym sessions. Multi-user via Google OAuth.
 
 ## Stack
-- Next.js 15 App Router + TypeScript
+- Next.js 16 App Router + TypeScript (Turbopack default bundler)
 - Tailwind CSS (dark-only, no toggle — CSS vars in `app/globals.css`)
 - shadcn/ui components (manually created, no CLI)
 - Prisma ORM + **Neon PostgreSQL** (production)
@@ -17,7 +17,7 @@ Personal workout tracker for GoodLife gym sessions. Multi-user via Google OAuth.
 ## Key commands
 ```bash
 npm run dev          # local dev server
-npm run build        # prisma generate && next build
+npm run build        # prisma generate && db-push + plan sync (Vercel prod only) && next build
 npm run db:seed      # re-seed templates
 npm run db:studio    # Prisma Studio
 ```
