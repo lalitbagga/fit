@@ -126,7 +126,10 @@ async function main() {
 
   lines.push("## Current rotation");
   for (const t of rotation) {
-    lines.push(`- ${t.emoji} ${t.name} (order ${t.order}) — ${t.exercises.map((e) => `${e.name} ${e.sets}×${e.repsTarget}`).join("; ")}`);
+    lines.push(`- ${t.emoji} ${t.name} (order ${t.order})`);
+    for (const e of t.exercises) {
+      lines.push(`  - ${e.name} ${e.sets}×${e.repsTarget}${e.notes ? ` — ${e.notes}` : ""}`);
+    }
   }
   if (next) lines.push(`\n**Suggested next session:** ${next.emoji} ${next.name} (after last rotation workout: ${lastName ?? "none"}).`);
   lines.push("");
