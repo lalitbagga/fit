@@ -34,8 +34,8 @@ async function main() {
     // Nest related rows where it makes the dump more usable
     const include: Record<string, { include?: object }> = {};
     if (model === "workout") include.exercises = { include: { sets: true } };
-    if (model === "workoutExercise") include.sets = true;
-    if (model === "workoutTemplate") include.exercises = true;
+    if (model === "workoutExercise") include.sets = {};
+    if (model === "workoutTemplate") include.exercises = {};
     const args = Object.keys(include).length ? { include } : undefined;
     const rows = await delegate.findMany(args);
     summary[model] = rows.length;
