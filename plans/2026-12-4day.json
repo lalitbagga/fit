@@ -1,0 +1,55 @@
+{
+  "plan": "4-Day Rotation (Dec 2026)",
+  "description": "Built only from Lalit's 51 logged workouts (Apr–Dec 2026), for a 34-year-old at 74 kg with excess tummy fat. GoodLife machines only — every lift below is one he has actually logged. Rotate in order, with a rest day between sessions (matches his recent 2×/week rhythm). Double progression: same weight every working set; when all sets hit the top of the range, add the smallest jump. Rest 60-90s on main lifts, 45-60s on accessories. Every day ends with an incline treadmill walk — cardio/core was only 13 of his last 51 sessions and absent for a month, so it is non-negotiable here. No spot-reduction: fat loss comes from the cardio + a calorie deficit, not from any single exercise.",
+  "templates": [
+    {
+      "name": "Day 1 — Push (Dec-2026)",
+      "emoji": "💪",
+      "exercises": [
+        { "name": "Machine Chest Press", "sets": 4, "repsTarget": "8-10", "notes": "Main lift. 65 all sets (70 was only 6 reps on 12-19); 4x10 → 70. Pause 1s at chest." },
+        { "name": "Incline press machine", "sets": 3, "repsTarget": "8-12", "notes": "50; 3x12 → 55 (55 hit twice, 50 last session). Upper chest focus." },
+        { "name": "Shoulder Press Machine", "sets": 3, "repsTarget": "8-12", "notes": "55; 3x12 → 60. Press to full lockout, no bounce." },
+        { "name": "Cable & fly", "sets": 3, "repsTarget": "12", "notes": "34 (40 was once, 34 twice since); 3x12 → 40. Big stretch, 1s squeeze. Pump over weight." },
+        { "name": "Tricep extension", "sets": 3, "repsTarget": "10-12", "notes": "70 — rock solid for 4 weeks. Push to 12 reps before adding weight." },
+        { "name": "Incline Treadmill Walk", "sets": 1, "repsTarget": "10-15 min", "notes": "Finisher. 10-15% incline, 4-5 km/h. Don't skip — this is the fat-loss part." }
+      ]
+    },
+    {
+      "name": "Day 2 — Pull + Quads (Dec-2026)",
+      "emoji": "🚣",
+      "exercises": [
+        { "name": "Chest supported row machine", "sets": 4, "repsTarget": "8-10", "notes": "Main lift. 40 (45 hit on 12-10, 35 last session); 4x10 → 45. Squeeze 1s at the end." },
+        { "name": "Hack Squat", "sets": 3, "repsTarget": "10", "notes": "135 — most consistent lift in the log (3x10, three sessions running). 3x12 → 145. 2-3s down." },
+        { "name": "Lat Pulldowns", "sets": 3, "repsTarget": "8-12", "notes": "55; 3x12 → 60. Elbows down to ribs." },
+        { "name": "Seated Cable Row", "sets": 3, "repsTarget": "10-12", "notes": "50 (hit twice, 42.5 last session); 3x12 → 55. Chest up, pull to belly button." },
+        { "name": "Biceps curl", "sets": 3, "repsTarget": "10", "notes": "75 (85 was one top set, 80 was 6 reps, 65 last session). All sets at 10 → 80." },
+        { "name": "Hammer Curls", "sets": 3, "repsTarget": "12", "notes": "25. Brachialis/forearm finisher." },
+        { "name": "Incline Treadmill Walk", "sets": 1, "repsTarget": "10 min", "notes": "Finisher. 10% incline, 4-5 km/h." }
+      ]
+    },
+    {
+      "name": "Day 3 — Legs + Core (Dec-2026)",
+      "emoji": "🦵",
+      "exercises": [
+        { "name": "Leg Press", "sets": 4, "repsTarget": "8-12", "notes": "Main lift. 225; 4x12 → 245. Full depth, lower back stays down." },
+        { "name": "Seated leg curl", "sets": 3, "repsTarget": "10-12", "notes": "80; 3x12 → 85 (85 hit once). Slow 3s release." },
+        { "name": "Leg extension", "sets": 3, "repsTarget": "12", "notes": "65; 3x12 → 70. 1s squeeze at top." },
+        { "name": "Standing calf raise", "sets": 3, "repsTarget": "12-15", "notes": "170; 3x15 → 180. 2s pause in the stretch, no bouncing." },
+        { "name": "Vertical machine crunch", "sets": 3, "repsTarget": "12", "notes": "35 — re-test, last done in September. Fewer than 12 reps → drop to 30. Core work for the tummy." },
+        { "name": "Plank", "sets": 3, "repsTarget": "60s", "notes": "Core finisher. Flat back, ribs down, breathe." }
+      ]
+    },
+    {
+      "name": "Day 4 — Pump + Cardio (Dec-2026)",
+      "emoji": "🔥",
+      "exercises": [
+        { "name": "Decline press machine", "sets": 3, "repsTarget": "10-12", "notes": "50; 3x12 → 55. Lower chest pump day — lighter than Day 1." },
+        { "name": "Incline DB Press", "sets": 3, "repsTarget": "12", "notes": "35 — re-test, last done in May. Fewer than 10 reps → drop to 30. Controlled tempo." },
+        { "name": "Lateral raise machine", "sets": 3, "repsTarget": "12-15", "notes": "55; 3x15 → 60 (60 hit once). Lead with elbows, not hands." },
+        { "name": "Reverse Pec Deck", "sets": 3, "repsTarget": "12-15", "notes": "45; 3x15 → 50. Rear delts — keeps shoulders healthy." },
+        { "name": "Tricep Rope Pushdowns", "sets": 3, "repsTarget": "12-15", "notes": "25 — re-test, last done in May. Fewer than 12 reps → drop to 20. Split the rope at the bottom." },
+        { "name": "Incline Treadmill Walk", "sets": 1, "repsTarget": "15-20 min", "notes": "Longest cardio day. 12-15% incline, 4-5 km/h. The main fat-loss session." }
+      ]
+    }
+  ]
+}
