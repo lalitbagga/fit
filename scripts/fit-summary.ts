@@ -53,6 +53,7 @@ async function main() {
     where: { userId: user.id, OR: [{ completedAt: { gte: since } }, { completedAt: null, createdAt: { gte: since } }] },
     orderBy: [{ completedAt: "desc" }, { createdAt: "desc" }],
     include: {
+      template: { select: { name: true } },
       exercises: { orderBy: { order: "asc" }, include: { sets: { orderBy: { setNumber: "asc" } } } },
     },
   });
